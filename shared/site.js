@@ -192,11 +192,9 @@
   $$('[data-lang]').forEach(b => b.addEventListener('click', () => apply(b.dataset.lang)));
   window.SITE = { waUrl, tr, get lang() { return lang; } };
 
-  let start = 'en';
-  try { start = localStorage.getItem('site-lang') || ''; } catch (e) {}
-  // ?lang=tr in the link wins (e.g. send the owner the Turkish version directly)
+  // Every site opens in Turkish. Only an explicit ?lang=en|ru|ar in the link overrides it.
+  let start = 'tr';
   const qp = new URLSearchParams(location.search).get('lang');
   if (qp && ST[qp]) start = qp;
-  if (!start) { const nl = (navigator.language || 'en').slice(0, 2); start = ST[nl] ? nl : 'en'; }
-  apply(start);
+  apply(ST[start] ? start : 'en');
 })();

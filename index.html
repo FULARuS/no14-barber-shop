@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Bebas+Neue&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared/salon.css">
 <style>
-:root{--bg:#0d0c0b;--bg2:#171412;--ink:#f2e8d5;--mut:#a89c88;--brass:#c9954a;--brass2:#e8c07a;--oxb:#a3322a;--line:rgba(242,232,213,.14);
+:root{--bk-win:linear-gradient(160deg,#1b1714,#100e0c);--bk-bar:#0d0b09;--bk-side:#14110e;--bk-glow:#a3322a;--bk-ok:#7bd88f;--bg:#0d0c0b;--bg2:#171412;--ink:#f2e8d5;--mut:#a89c88;--brass:#c9954a;--brass2:#e8c07a;--oxb:#a3322a;--line:rgba(242,232,213,.14);
   --bk-ink:var(--ink);--bk-card:rgba(242,232,213,.04);--bk-line:rgba(242,232,213,.2);--bk-on:var(--brass);--bk-on-ink:#161210;--bk-accent:var(--brass2);--bk-accent-ink:#161210;--bk-r:4px;--bk-font-h:'Bebas Neue',sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif;overflow-x:hidden}
@@ -104,7 +104,7 @@ footer{padding:40px 0 60px;text-align:center;color:var(--mut);font-size:13px;bor
 <header id="hd"><div class="wrap nav">
   <a class="logo" href="#top">NO<b>.</b>14</a>
   <nav><a href="#services" data-i18n="nav.svc">Services</a><a href="#book" data-i18n="nav.book">Book</a><a href="#reviews" data-i18n="nav.rev">Reviews</a><a href="#visit" data-i18n="nav.visit">Visit</a></nav>
-  <div class="lang"><button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ru">RU</button></div>
+  <div class="lang"><button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
 </div></header>
 
 <main id="top">
@@ -118,10 +118,6 @@ footer{padding:40px 0 60px;text-align:center;color:var(--mut);font-size:13px;bor
   <div class="badge"><div class="rate"><b>4.6</b><span><i class="st">★★★★★</i><span data-i18n="hero.rev">131 Google reviews</span></span></div><div class="open" data-open="0">…</div></div>
 </section>
 
-<div class="tick" aria-hidden="true"><div>
-  <span data-i18n="tk.1">Haircut</span><span data-i18n="tk.2">Beard trim</span><span data-i18n="tk.3">Shave</span><span>Caferağa</span><span>Moda</span><span data-i18n="tk.1">Haircut</span><span data-i18n="tk.2">Beard trim</span><span data-i18n="tk.3">Shave</span><span>Caferağa</span><span>Moda</span>
-  <span data-i18n="tk.1">Haircut</span><span data-i18n="tk.2">Beard trim</span><span data-i18n="tk.3">Shave</span><span>Caferağa</span><span>Moda</span><span data-i18n="tk.1">Haircut</span><span data-i18n="tk.2">Beard trim</span><span data-i18n="tk.3">Shave</span><span>Caferağa</span><span>Moda</span>
-</div></div>
 
 <section><div class="wrap about">
   <div class="frame rv"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLccJx9baNX1038SWC3NC_5XhMxA4CPDqP3XVTzW7UPdH6zWeBAQzNqQ2HWrZHGIEv7mWQs4oNBqbt9-uQXenkBEF99hAQtpzd0OIfiD5uq0YyNuU5LkN39nWNG88JOcbFRbST1E2cojLZLX=w900" alt="No 14 Barber Shop storefront on Ağabey Sokak" loading="lazy"><span class="tag">Ağabey Sk. 14</span></div>
@@ -143,7 +139,7 @@ footer{padding:40px 0 60px;text-align:center;color:var(--mut);font-size:13px;bor
 
 <section class="book" id="book"><div class="wrap">
   <div class="head rv"><div><span class="kick" data-i18n="bk.kick">Booking</span><h2 data-i18n="bk.h">Pick your barber</h2></div><p data-i18n="bk.p">Choose who cuts, the day and a free time. The request lands in the shop&rsquo;s WhatsApp.</p></div>
-  <div class="panel rv"><div id="book-ui"></div></div>
+  <div class="rv"><div id="book-ui"></div></div>
 </div></section>
 
 <section class="rev" id="reviews"><div class="wrap">
@@ -170,7 +166,7 @@ footer{padding:40px 0 60px;text-align:center;color:var(--mut);font-size:13px;bor
 <footer><div class="wrap">Demo concept · not the official website of No 14 Barber Shop</div></footer>
 
 <script>
-window.SALON={slug:'no14-barber-shop',phone:'905384681517',step:30,
+window.SALON={title:'No 14 Barber Shop',slug:'no14-barber-shop',phone:'905384681517',step:30,
  hours:{0:null,1:['10:30','21:00'],2:['10:30','21:00'],3:['10:30','21:00'],4:['10:30','21:00'],5:['10:30','21:00'],6:['10:30','21:00']},
  masters:[
   {id:'abdullah',name:'Abdullah',role:{en:'Barber · named in the reviews',tr:'Berber · yorumlarda adı geçiyor',ru:'Барбер · упоминается в отзывах'},init:'A'},
