@@ -62,7 +62,7 @@
 
   /* ---------- step panes ---------- */
   function paneMaster() {
-    return `<h3 class="bkw-h">${t('bk.m')}</h3><div class="bkw-grid m">` + [masterObj('any'), ...S.masters].map(m => {
+    return `<h3 class="bkw-h">${t('bk.m')}</h3><div class="bkw-grid bkw-gm">` + [masterObj('any'), ...S.masters].map(m => {
       const nf = nextFree(m.id);
       return `<button type="button" class="bkw-card${st.master === m.id ? ' on' : ''}" data-act="m" data-v="${m.id}">${avatar(m)}<strong>${esc(m.name)}</strong><span>${esc(L(m.role))}</span>` +
         `<em><i class="pulse"></i>${t('bk.free')}: ${nf ? dayLabel(nf.d, nf.i) + ' ' + hm(nf.m) : t('bk.closed')}</em></button>`;
@@ -96,8 +96,8 @@
     return `<h3 class="bkw-h">${t('bk.t')}<small>${d.toLocaleDateString(loc[lang], { weekday: 'long', day: 'numeric', month: 'long' })}</small></h3>${any ? html : `<p class="bkw-empty">${t('bk.none')}</p>`}`;
   }
   function paneService() {
-    return `<h3 class="bkw-h">${t('bk.s')}</h3><div class="bkw-grid s">` + S.services.map((s, i) =>
-      `<button type="button" class="bkw-card sv${st.service === s.id ? ' on' : ''}" data-act="s" data-v="${s.id}"><span class="bkw-n">${pad(i + 1)}</span><strong>${t('sv.' + s.id)}</strong></button>`).join('') +
+    return `<h3 class="bkw-h">${t('bk.s')}</h3><div class="bkw-grid bkw-gs">` + S.services.map((s, i) =>
+      `<button type="button" class="bkw-card bkw-sv${st.service === s.id ? ' on' : ''}" data-act="s" data-v="${s.id}"><span class="bkw-n">${pad(i + 1)}</span><strong>${t('sv.' + s.id)}</strong></button>`).join('') +
       `</div><label class="bkw-name"><span>${t('bk.name')}</span><input type="text" autocomplete="given-name" value="${esc(st.name)}"></label>`;
   }
 
